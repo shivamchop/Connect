@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Voters | Connect</title>
+    <link rel="stylesheet" href="smart-voters.css">
+    <link rel="icon" href="../assets/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="../index.html" class="logo">Connect<span>.</span></a>
+    <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#about">About Us</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="eyebrow">YOUR VOICE MATTERS</p>
+        <h1>Make Informed Choices.<span>Vote Responsibly.</span></h1>
+        <p class="hero-description">
+            Learn about political representatives, explore their
+            backgrounds and understand their promises. Make decisions
+            based on information, not assumptions.
+        </p>
+        <div class="hero-buttons">
+            <a href="#politicians" class="btn btn-dark">Politician Information</a>
+            <a href="#elections" class="btn btn-light">Upcoming Election</a>
+        </div>
+    </div>
+</section>
+
+<section class="politician-section section" id="politicians">
+
+    <div class="section-heading">
+        <p class="eyebrow">KNOW YOUR REPRESENTATIVES</p>
+        <h2>Find Your Politician</h2>
+        <p>
+            Search by politician name to explore their profile.
+            Type <strong>all</strong> to browse all demo characters.
+        </p>
+    </div>
+
+    <div class="demo-notice">
+        <strong>Demo information:</strong>
+        All sample characters and their records are fictional
+        and created for entertainment and website demonstration.
+        They are not real politicians or real public records.
+    </div>
+
+    <form class="search-container" id="searchForm">
+        <div class="search-box">
+            <span class="search-icon">⌕</span>
+            <input
+                type="search"
+                id="politicianSearch"
+                placeholder="Search a politician's name or type all..."
+                autocomplete="off"
+            >
+            <button type="submit" class="search-button">Search</button>
+        </div>
+    </form>
+
+    <div class="search-tools">
+        <span id="resultCount">Search to view politician profiles</span>
+        <button type="button" id="clearSearch">Clear</button>
+    </div>
+
+
+    <!-- Empty initially. Search results will appear here. -->
+    <div class="politician-results" id="politicianResults"></div>
+
+
+</section>
+
+<section class="election-section section" id="elections">
+    <div class="section-heading">
+        <p class="eyebrow">STAY ELECTION-READY</p>
+        <h2>Upcoming Elections</h2>
+        <p>
+            Stay informed about election announcements and schedules.
+        </p>
+    </div>
+
+    <div class="election-grid">
+        <article class="election-card">
+            <p class="election-type">LOCAL ELECTION</p>
+            <h3>Maharashtra Local Body Elections</h3>
+            <p><strong>Voting Date:</strong> To be announced</p>
+            <span class="election-status">Check official schedule</span>
+        </article>
+
+        <article class="election-card">
+            <p class="election-type">STATE ELECTION</p>
+            <h3>Maharashtra Assembly Elections</h3>
+            <p><strong>Voting Date:</strong> To be announced</p>
+            <span class="election-status">Check official schedule</span>
+        </article>
+    </div>
+
+    <div class="election-source">
+        <p>For official election announcements, visit the Election Commission of India.</p>
+        <a href="https://www.eci.gov.in/" target="_blank" rel="noopener noreferrer">
+            Visit Election Commission of India →
+        </a>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-main">
+        <div class="footer-brand">
+            <a href="../index.html" class="logo">Connect<span>.</span></a>
+            <p>Connecting citizens, encouraging transparency and creating better communities.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="../index.html">Home</a>
+            <a href="../index.html#about">About Us</a>
+            <a href="../index.html#features">Our Features</a>
+            <a href="complaints.html">Complaints</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Our Focus</h3>
+            <a href="complaints.html">Public Issues</a>
+            <a href="budget.html">Budget Transparency</a>
+            <a href="safety.html">Neighbourhood Safety</a>
+            <a href="smart-voters.html">Smart Voters</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Our Mission</h3>
+            <p>A transparent, responsible and connected community. Better information leads to better decisions.</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Connect. All rights reserved.</p>
+        <p>People. Government. Together.</p>
+    </div>
+</footer>
+
+<script src="smart-voters.js"></script>
+</body>
+</html>
